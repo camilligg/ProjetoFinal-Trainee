@@ -1,0 +1,20 @@
+.form-subtitle-link {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 24px;
+    text-align: left; 
+    cursor: pointer;
+}
+
+.form-subtitle-link strong {
+    color: #007BFF; 
+}
+
+.login-form {
+    margin-top: 30px;
+    flex-grow: 1; 
+}
+
+.terms-text {
+    margin-top: auto; 
+}

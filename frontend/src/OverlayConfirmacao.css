@@ -1,0 +1,84 @@
+.confirm-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000; 
+}
+
+.confirm-container {
+  background-color: #FFFFFF;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  width: 90%;
+  max-width: 320px;
+  box-sizing: border-box;
+  
+  animation: fadeIn 0.2s ease-out;
+}
+
+.confirm-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #007BFF; 
+  text-align: center;
+  margin: 0 0 24px 0;
+}
+
+.confirm-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.confirm-btn {
+  flex-grow: 1;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 18px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+.confirm-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+.btn-no {
+  background-color: #1A1A1A;
+  color: white;
+}
+
+.btn-no:hover {
+  background-color: #333;
+}
+
+.btn-yes-delete {
+  background-color: #CC0000;
+  color: white;
+}
+
+.btn-yes-delete:hover {
+  background-color: #E53E3E;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

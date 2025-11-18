@@ -1,0 +1,94 @@
+.task-create-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%; 
+  padding: 0;
+  background-color: #FFFFFF;
+}
+
+.task-create-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px;
+  padding-top: 40px; 
+  border-bottom: 1px solid #F0F0F0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+  cursor: pointer;
+  padding: 0;
+  width: 40px; 
+  text-align: left;
+}
+
+.task-create-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #007BFF; 
+  margin: 0;
+  text-align: center;
+  flex-grow: 1;
+}
+
+.header-placeholder {
+  width: 40px; 
+}
+
+.task-create-form {
+  padding: 24px;
+  flex-grow: 1; 
+  overflow-y: auto; 
+}
+
+.task-create-form .input-field {
+  margin-bottom: 16px; 
+  background-color: #F8F9FA; 
+  border: 1px solid #E0E0E0;
+}
+
+.task-create-form .input-field:focus {
+  background-color: #FFFFFF;
+  border-color: #007BFF;
+}
+
+.task-description {
+  height: 160px;
+  resize: none; 
+  font-family: 'Inter', sans-serif; 
+}
+
+.task-create-footer {
+  padding: 24px;
+  padding-bottom: 34px; 
+  margin-top: auto; 
+  background-color: #FFFFFF;
+}
+
+.btn-save-task {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+
+  background-color: #00D4C7; 
+  color: white;
+}
+
+.btn-save-task:hover {
+  background-color: #00B0A3;
+}
+
+.date-picker-wrapper {
+  width: 100%;
+}

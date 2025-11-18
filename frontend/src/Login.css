@@ -1,0 +1,153 @@
+.login-container {
+    width: 375px;
+    height: 812px;
+    background-color: #FFFFFF;
+    padding: 24px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #E0E0E0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+}
+
+.app-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #007BFF;
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 0;
+    padding: 0 12px; 
+}
+
+.login-form {
+    margin-top: 100px;
+    flex-grow: 1;
+    padding: 0 12px; 
+}
+
+.form-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.form-subtitle {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+.input-field {
+    width: 100%; 
+    padding: 14px;
+    border: 1px solid #DDD;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    font-size: 16px;
+    box-sizing: border-box;
+    background-color: #FFFFFF;
+}
+
+.input-field::placeholder {
+    color: #999;
+}
+
+.input-field:focus {
+    outline: none;
+    border-color: #007BFF;
+}
+
+.btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.login-form .btn-primary {
+    background-color: #007BFF;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+}
+
+.separator {
+  display: flex;
+  align-items: center; 
+  text-align: center;
+  color: #AAA;
+  font-size: 14px;
+  margin: 32px 0;
+}
+
+.separator::before,
+.separator::after {
+  content: '';
+  flex: 1; 
+  border-bottom: 1px solid #DDD; 
+}
+
+.separator span {
+  padding: 0 12px; 
+}
+
+.login-form .btn-secondary {
+    background-color: #007BFF;
+    color: white;
+    margin-bottom: 24px;
+}
+
+.btn-secondary:hover {
+    background-color: #0056b3;
+}
+
+.social-login {
+    margin-top: 0;
+    margin-bottom: 24px;
+    padding: 0 12px; 
+}
+
+.btn-social {
+    background-color: #F0F0F0;
+    color: #444;
+    border: 1px solid #E0E0E0;
+    font-weight: 500;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-social:hover {
+    background-color: #E8E8E8;
+}
+
+.terms-text {
+    font-size: 12px;
+    color: #888;
+    text-align: center;
+    margin-top: auto;
+    line-height: 1.5;
+    padding: 16px 12px 0 12px; 
+}
+
+.terms-text strong {
+    color: #666;
+}

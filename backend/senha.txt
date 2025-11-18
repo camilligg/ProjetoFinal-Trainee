@@ -1,0 +1,5 @@
+jlSTFwg43tamlyyd
+senha do mongoDB
+
+
+mongodb+srv://nicolasamaralsantos_db_user:jlSTFwg43tamlyyd@cluster0.yo0xvyx.mongodb.net/?appName=Cluster0
